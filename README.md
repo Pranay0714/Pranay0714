@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://github.com/Pranay0714/Pranay0714/blob/main/profile banner.png" />
 </p>
-
+[![Portfolio](https://img.shields.io/badge/My_Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
 # Hi, I'm Pranay 👋
 
 ### Full Stack Developer | MCA Student
